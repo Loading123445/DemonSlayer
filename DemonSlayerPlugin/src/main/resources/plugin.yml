@@ -1,0 +1,30 @@
+name: DemonSlayer
+version: 1.0.0
+main: me.demonslayer.DemonSlayerPlugin
+api-version: 1.19
+author: YourName
+description: Demon Slayer game mode for Minecraft
+
+commands:
+  race:
+    description: Управление расами Demon Slayer
+    usage: /race [info|set|reset]
+    aliases: [раса, класс]
+  breath:
+    description: Стиль дыхания
+    usage: /breath [set|reset|menu]
+    aliases: [дыхание, bs]
+
+permissions:
+  demonslayer.admin:
+    description: Доступ к административным командам
+    default: op
+  demonslayer.player:
+    description: Базовые права игрока
+    default: true
+  demonslayer.style.sun:
+    description: Доступ к стилю Солнца (донат)
+    default: false
+  demonslayer.style.moon:
+    description: Доступ к стилю Луны (донат)
+    default: false
